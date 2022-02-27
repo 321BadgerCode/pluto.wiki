@@ -1,2 +1,2 @@
-Pluto is a 3D game.
+Pluto is a 3D game where the player has to defend pluto from waves of enemies who are attempting to mine pluto of it's plutonium for wealth, which make pluto smaller, which is why it's no longer a planet and is labeled a dwarf planet currently, so the player's goal is to keep pluto a planet.
 ![R](https://user-images.githubusercontent.com/83559316/155869495-46746460-74d0-4c2a-8330-9cc588f98dfc.jpg)
